@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta>
+    <meta>
+    <title>My Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <main class="container">
+        <h1>My Task Manager</h1>
+        <p class="subtitle">Write down what you need to do.</p>
+
+        <form id="taskForm">
+            <input type="text" id="taskInput" placeholder="Enter a task..." aria-label="New task" required>
+            <button type="submit">Submit</button>
+        </form>
+
+        <ul id="taskList"></ul>
+        <p id="emptyMessage">You have no tasks yet. Add one above!</p>
+    </main>
+</body>
+
+</html>
