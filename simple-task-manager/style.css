@@ -56,7 +56,7 @@ button {
 }
 
 button:hover {
-    background-color: #2444ad;
+    background-color: #983535;
 }
 
 ul {
@@ -71,7 +71,7 @@ ul {
     gap: 12px;
     padding: 12px;
     margin-bottom: 10px;
-    background-color: #f5f6fa;
+    background-color: #f4f4f8;
     border-radius: 6px;
 }
 
